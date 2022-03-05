@@ -25,5 +25,5 @@ Para o desenvolvimento foram utilizados como seguintes tecnologias:
 # 📘 Questões
 
 * [ Resolução Questão 01 ](https://github.com/andreymonteiro/Desafio-de-Programacao-Capgemini-TurmaB/wiki/Quest%C3%A3o-01)
-* [ Resolução Questão 02 ](https://github.com/JuFaro/desafio-academia-capgemini/wiki/Quest%C3%A3o-02)
+* [ Resolução Questão 02 ](https://github.com/andreymonteiro/Desafio-de-Programacao-Capgemini-TurmaB/wiki/Quest%C3%A3o-02)
 * [ Resolução Questão 03 ](https://github.com/JuFaro/desafio-academia-capgemini/wiki/Quest%C3%A3o-03)
