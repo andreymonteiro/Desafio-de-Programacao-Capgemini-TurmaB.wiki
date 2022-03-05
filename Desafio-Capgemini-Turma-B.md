@@ -22,7 +22,7 @@ Para o desenvolvimento foram utilizados como seguintes tecnologias:
 5. Os testes unitários estão divididos em 3 arquivos .java **( QuestaoUmTeste.java, QuestaoDoisTeste.java e QuestãoTresTeste.java)** no diretório "**src/br/com/capgemini/desafio/testes/**".
 6. Para rodar os testes enviados.java **QuestaoUmTeste, QuestionaoDoisTeste.java ou QuestãoTresTeste.java** e os execute.
 
-# 📘 Perguntas
+# 📘 Questões
 
 * [ Resolução Questão Um ](https://github.com/JuFaro/desafio-academia-capgemini/wiki/Quest%C3%A3o-01)
 * [ Resolução Questão Dois ](https://github.com/JuFaro/desafio-academia-capgemini/wiki/Quest%C3%A3o-02)
