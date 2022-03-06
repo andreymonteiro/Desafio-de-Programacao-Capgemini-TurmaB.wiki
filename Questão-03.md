@@ -8,7 +8,7 @@
     public class Questao03 {
 	
 	public static void main(String[] args) {
-		Scanner entrada = new Scanner(System.in);
+	        Scanner entrada = new Scanner(System.in);
 		String[] lista;//Vetor de palavras da frase
 
         System.out.print("Digite uma frase:");
