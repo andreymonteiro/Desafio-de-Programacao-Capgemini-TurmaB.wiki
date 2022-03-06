@@ -1,11 +1,13 @@
-package questoes;
-import java.util.ArrayList;
-import java.util.Scanner;
-import java.util.List;
-import java.util.Arrays;
-import java.util.Collections;
+## 📘Questão 01
 
-public class Questao01 {
+    package questoes;
+    import java.util.ArrayList;
+    import java.util.Scanner;
+    import java.util.List;
+    import java.util.Arrays;
+    import java.util.Collections;
+
+    public class Questao01 {
 	
 	public static void main(String[] args) {
 		Scanner entrada = new Scanner(System.in);
