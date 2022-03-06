@@ -8,16 +8,6 @@
     public class Questao03 {
 	
 	public static void main(String[] args) {
-		//Declaração de variaveis
-		/*
-        * int t = 0;//Numero de caracteres
-        * int x = 0;//Posicao de caracteres na fraseJunta
-        * String fraseJunta = "";//String contendo todas palavras juntas
-        * String[] lista;//Vetor de palavras da frase
-        * double raiz;//Calculo de raiz de t
-        * int tRaiz;//Arredondando raiz para cima
-        * String[][] saida;//Criando vetor bidimensional das letras
-        */
 		Scanner entrada = new Scanner(System.in);
 		String[] lista;//Vetor de palavras da frase
 
@@ -25,14 +15,9 @@
         String frase = entrada.nextLine();
 
         lista = frase.split(" ");
-        
         textoEncriptado(lista);
-        
-        
-        
 	}
 
-	
 	public static String textoEncriptado(String[] lista) {
 		int t = 0;//Numero de caracteres
         int x = 0;//Posicao de caracteres na fraseJunta
@@ -67,7 +52,6 @@
                 x++;
             }
         }
-
         /*
          * Saida
          */
@@ -76,13 +60,10 @@
             for(int j = 0; j < tRaiz; j++) {
                 System.out.print(saida[j][i]);
                 exit += saida[j][i];
-                
             }
             System.out.print(" ");
             exit += " ";
         }
         return exit;
 	}
-	
-	
     }
