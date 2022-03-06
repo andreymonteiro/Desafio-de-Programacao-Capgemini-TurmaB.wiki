@@ -1,25 +1,25 @@
 ## ✏️Resolução
 
-    questões de pacote;
+    package questoes;
 
     import java.util.ArrayList;
     import java.util.List;
-    importar java.util.Scanner;
+    import java.util.Scanner;
 
-    classe pública Perguntao02 {
+    public class Questao02 {
 
 	public static void main(String[] args) {
-		Entrada do Scanner = new Scanner(System.in);
+		Scanner entrada = new Scanner(System.in);
 
 		ArrayList<Integer> n = new ArrayList();
-		loop booleano = true;
+		boolean loop = true;
 
-		while (laço) {
-			System.out.println("Digite os numeros do vetor (Para completar uma letra): ");
+		while (loop) {
+			System.out.println("Digite os numeros do vetor (Para concluir digite uma letra): ");
 			if (entrada.hasNextInt()) {
 				n.add(entrada.nextInt());
-			} outro {
-				laço = falso;
+			} else {
+				loop = false;
 			}
 		}
 		
@@ -38,7 +38,7 @@
 			}
 		}
 		System.out.print("Saida:" + pares);
-		retornar pares;
+		return pares;
 
 	}
 
