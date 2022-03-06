@@ -42,4 +42,4 @@
 		System.out.println("A Mediana dos números citados é " + resultado);
 		return resultado;
 	}
-}
+    }
